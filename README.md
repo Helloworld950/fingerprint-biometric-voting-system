@@ -20,6 +20,7 @@ A standalone, offline biometric electronic voting terminal built on the **ATmega
 | Prototyping | 840-Point Breadboard, Jumper Wires, USB-B Cable / 9V Supply | 1 set |
 
 ## Hardware & Circuit Schematic
+
 [hardware_implementation.jpeg]
 
 [schematics.png]
