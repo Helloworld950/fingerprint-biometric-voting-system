@@ -19,6 +19,11 @@ A standalone, offline biometric electronic voting terminal built on the **ATmega
 | Audio Feedback | 10 mm 5V Piezo Buzzer | 1 |
 | Prototyping | 840-Point Breadboard, Jumper Wires, USB-B Cable / 9V Supply | 1 set |
 
+## Hardware & Circuit Schematic
+[hardware_implementation.jpeg]
+
+[schematics.png]
+
 ## Pin Mapping (Arduino Uno R3)
 | Arduino Pin | Connected Module | Signal / Function |
 | :--- | :--- | :--- |
