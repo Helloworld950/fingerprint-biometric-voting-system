@@ -21,9 +21,9 @@ A standalone, offline biometric electronic voting terminal built on the **ATmega
 
 ## Hardware & Circuit Schematic
 
-[hardware_implementation.jpeg]
+![hardware implementation](hardware_implementation.jpeg)
 
-[schematics.png]
+![schematics](schematics.png)
 
 ## Pin Mapping (Arduino Uno R3)
 | Arduino Pin | Connected Module | Signal / Function |
@@ -44,7 +44,7 @@ A standalone, offline biometric electronic voting terminal built on the **ATmega
 
 ## Setup & Usage
 1. Wire the components according to the pin mapping table above.
-2. Install the required libraries in **Arduino IDE 2** and flash `firmware/biometric_voting_system.ino` to an Arduino Uno R3.
+2. Install the required libraries in **Arduino IDE 2** and flash `biometric_voting_system.ino` to an Arduino Uno R3.
 3. On first boot (or after sending `WIPEALL` at 9600 baud), follow the LCD prompt to enroll **Admin ID #1** (2-step fingerprint capture).
 4. Scan **Admin ID #1** during Voting Mode to open the Admin Menu:
    - **Button A:** View live results and leading candidate.
